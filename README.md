@@ -45,7 +45,7 @@ The lower F1-selected thresholds identified more positive cases and reduced fals
 
 ## AI assistance
 
-ChatGPT and Codex assisted with refining the research question, planning the threshold-analysis workflow and notebook, interpreting the analysis outputs, and reviewing and editing the manuscript. I, Caleb Burbank, ran the notebook and reviewed the outputs and interpretations. AI tools are acknowledged in the paper and are not listed as authors.
+ChatGPT and Codex assisted with planning the analysis notebook and editing manuscript language. I, Caleb Burbank, ran the notebook, reviewed the code, outputs, interpretations, and final text. AI tools are acknowledged in the paper and are not listed as authors.
 
 ## Limitations
 
