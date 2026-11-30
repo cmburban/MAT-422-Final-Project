@@ -1,4 +1,4 @@
-# MAT 422: Probability Thresholds in Diabetes Classification
+# MAT 422 Final Project: Probability Thresholds in Diabetes Classification
 
 **Author:** Caleb Burbank  
 **Course:** MAT 422  
